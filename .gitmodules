@@ -1,0 +1,6 @@
+[submodule "Submodules/UnityGaussianSplatting"]
+	path = Submodules/UnityGaussianSplatting
+	url = https://github.com/AdrianTheFrog/UnityGaussianSplatting
+[submodule "Packages/UnityGaussianSplatting"]
+	path = Packages/UnityGaussianSplatting
+	url = https://github.com/AdrianTheFrog/UnityGaussianSplatting
