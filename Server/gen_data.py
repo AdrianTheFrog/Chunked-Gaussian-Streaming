@@ -143,7 +143,8 @@ end_header
 '''
 
     with open(outputPath+f"/{index}.ply", "wb") as f:
-        f.write(header.encode("utf-8") + full[gaussians].tobytes()) #gaussians.numpy()
+        #f.write(header.encode("utf-8") + full[gaussians].tobytes()) #gaussians.numpy()
+        f.write(full[gaussians].tobytes())
     #full = model['gaussian.scaling'].numpy()
     #with open(outputPath+f"/{index}.ply", "w") as f:
     #    output = []
